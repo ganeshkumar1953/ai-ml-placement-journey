@@ -1,0 +1,14 @@
+{
+    "name": "Karthi",
+    "rollno": 101,
+    "marks": {
+        "python": 88,
+        "java": 91
+    },
+    "active": true,
+    "backlog": null,
+    "skills": [
+        "python",
+        "sql"
+    ]
+}
